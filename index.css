@@ -1,0 +1,238 @@
+html, body {
+    margin: 0;
+    height: 100%;
+}
+body {
+    background-color: #f1f1f1;
+    display: flex;
+}
+
+.wrapper {
+    width: 100%;
+    min-height: 100vh; /* ocupa pelo menos toda a altura da tela */
+    display: flex;
+    background-color: aquamarine;
+}
+.main {
+    margin-left: 200px;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+.menu {
+   position: fixed;       /* fixa na tela */
+  top: 0;                /* encosta no topo */
+  left: 0;               /* encosta na esquerda */
+  width: 200px;          /* largura da sidebar */
+  height: 100vh;         /* ocupa a altura inteira da tela */
+  background-color: rgb(36, 46, 46);
+  padding: 10px;
+  padding-left: 0;
+  box-sizing: border-box;
+  overflow-y: auto;      /* rolagem caso o conteúdo seja maior que a tela */
+
+}
+.menu a {
+    display: block;
+    color: white;
+    padding: 20px;
+    text-decoration: none;
+}
+.menu a:hover {
+    background-color: rgb(41, 59, 59);
+}
+.menu img {
+    width: 100%;
+    height: auto;
+    margin-bottom: 20px;
+}
+.menu ul li::marker {
+    color: #227e19; /* escolha a cor desejada */
+}
+
+.header {
+    background-color: rgb(41, 59, 59);
+    min-height: 80px;
+}
+
+.content {
+    background-color: white;
+    flex: 1; /* ocupa o espaço restante */
+    padding: 20px;
+}
+
+.content blockquote {
+    border-left: 4px solid #227e19; /* Cor da borda */
+    padding-left: 16px; /* Espaçamento interno */
+    color: #555; /* Cor do texto */
+    font-style: italic; /* Estilo do texto */
+    margin: 20px 0; /* Margem superior e inferior */
+    background-color: #f9f9f9; /* Cor de fundo */
+}
+.header h1 {
+    color: #227e19; /* Cor do título */
+    font-size: 2em; /* Tamanho da fonte */
+    align-self: center;
+    font-family: 'Courier New', Courier, monospace;
+    padding-left: 20px;
+
+}
+.content h2 {
+    color: #227e19; /* Cor do título */
+    font-size: 1.5em; /* Tamanho da fonte */
+    margin-bottom: 10px; /* Espaçamento inferior */
+    font-family: 'Courier New', Courier, monospace;
+}
+.content h3 {
+    color: #227e19; /* Cor do título */
+    font-size: 1.2em; /* Tamanho da fonte */
+    margin-bottom: 10px; /* Espaçamento inferior */
+    font-family: 'Courier New', Courier, monospace;
+}
+.content img {
+    margin-top: 20px;
+    border-radius: 8px; /* Bordas arredondadas */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Sombra suave */
+    width: 500px;
+}
+.content p {
+    line-height: 1.6; /* Espaçamento entre linhas */
+    color: #333; /* Cor do texto */
+    font-size: 1.1em; /* Tamanho da fonte */
+    margin-bottom: 20px; /* Espaçamento inferior */
+    font-family: 'Arial', sans-serif;
+    border-left: 4px solid #227e19; /* Cor da borda */
+    padding-left: 16px; /* Espaçamento interno */
+}
+.content h4 {
+    color: #227e19; /* Cor do título */
+    font-size: 1.1em; /* Tamanho da fonte */
+    margin-bottom: 10px; /* Espaçamento inferior */
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.content button {
+    background-color: #227e19; /* Cor de fundo */
+    color: white; /* Cor do texto */
+    border: none; /* Sem borda */
+    padding: 10px 20px; /* Espaçamento interno */
+    font-size: 1em; /* Tamanho da fonte */
+    cursor: pointer; /* Cursor de mãozinha */
+    border-radius: 4px; /* Bordas arredondadas */
+    transition: background-color 0.3s ease; /* Transição suave */
+}
+.content button a {
+    color: white; /* Cor do texto do link */
+    text-decoration: none; /* Remove o sublinhado do link */
+}
+.content button:hover {
+    background-color: #1b5e14; /* Cor de fundo ao passar o mouse */
+}
+
+.footer {
+    background-color: rgb(41, 59, 59);
+    max-height: 100px;
+    margin-bottom: 0;
+    align-content: center;
+}
+.footer p {
+    color: white;
+    text-align: center;
+    padding: 30px;
+    margin: 0;
+}
+.img-text-row {
+    display: flex;
+    align-items: flex-start;
+    gap: 30px; /* espaço entre imagem e texto */
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.img-text-row img {
+    width: 350px;
+    max-width: 100%;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.img-text-row p {
+    flex: 1;
+    margin: 0;
+    padding-left: 16px;
+    margin-top: 20px;
+    line-height: 1.6;
+    color: #333;
+    font-size: 1.1em;
+    background-color: rgb(225, 252, 243);
+    font-family: 'Arial', sans-serif;
+}
+
+.cards-servicos {
+    display: flex;
+    gap: 24px;
+    flex-wrap: wrap;
+    margin-bottom: 30px;
+}
+
+.card-servico {
+    background: #f9f9f9;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+    padding: 24px;
+    min-width: 220px;
+    max-width: 300px;
+    flex: 1 1 220px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.card-servico h4 {
+    color: #227e19;
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+.card-servico p {
+    color: #333;
+    margin: 0;
+    padding: 0;
+    border: none;
+    background: none;
+    font-size: 1em;
+}
+
+/* Responsivo */
+@media (max-width: 900px) {
+    .cards-servicos {
+        flex-direction: column;
+        gap: 16px;
+    }
+}
+
+.tabela-horarios {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.tabela-horarios th,
+.tabela-horarios td {
+    border: 1px solid #ddd;
+    padding: 12px 15px;
+    text-align: left;
+}
+
+.tabela-horarios th {
+    background-color: #f2f2f2;
+    color: #333;
+}
+
+.tabela-horarios tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+.tabela-horarios tr:hover {
+    background-color: #f1f1f1;
+}
